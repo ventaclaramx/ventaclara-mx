@@ -1,0 +1,12 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="360" rx="40" fill="#F5F7FA"/>
+<g transform="translate(85,70)">
+<rect x="0" y="0" width="220" height="220" rx="52" fill="#123C69"/>
+<path d="M62 120 L98 156 L164 70" fill="none" stroke="#19A974" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55 55 H165" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.95"/>
+<path d="M55 90 H138" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.75"/>
+</g>
+<text x="350" y="155" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="800" fill="#123C69">VentaClara</text>
+<text x="785" y="155" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="800" fill="#19A974">MX</text>
+<text x="355" y="220" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="500" fill="#1F2937">Calcula tus precios y vende sin perder dinero.</text>
+</svg>

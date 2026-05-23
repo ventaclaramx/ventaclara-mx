@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VentaClara MX | Calcula tus precios y vende sin perder dinero</title>
+  <meta name="description" content="Calculadora gratuita para estimar precio de venta, utilidad real, comisiones, IVA, envío y margen. Herramientas simples para vendedores en México." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#12355B" />
+  <!-- Cuando exista dominio propio, agrega aquí canonical, Search Console y Analytics. -->
+  <meta property="og:title" content="VentaClara MX | Calculadora de Precio Real de Venta" />
+  <meta property="og:description" content="Calcula tus precios considerando costo, IVA, comisiones, envío, descuentos y utilidad real." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/img/icono_ventaclara_mx.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/css/styles.css" as="style" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="VentaClara MX Inicio">
+        <img src="assets/img/logo_ventaclara_mx.svg" alt="VentaClara MX" class="brand-logo" />
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menú</button>
+      <div class="nav-menu" id="nav-menu">
+        <a href="#calculadora">Calculadora</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#plantilla">Plantilla</a>
+        <a href="#preguntas">Preguntas</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Herramientas simples para vendedores en México</p>
+          <h1>Calcula tus precios y vende sin perder dinero.</h1>
+          <p class="hero-text">
+            Usa esta calculadora gratuita para estimar tu precio de venta considerando costo,
+            comisiones, envío, empaque, descuentos, IVA y utilidad deseada.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#calculadora">Usar calculadora gratis</a>
+            <a class="btn btn-secondary" href="#plantilla">Ver plantilla avanzada</a>
+          </div>
+          <div class="trust-row" aria-label="Beneficios principales">
+            <span>Sin registro</span>
+            <span>Gratis</span>
+            <span>Fácil de usar</span>
+          </div>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="mini-card mini-card-main">
+            <span>Precio sugerido</span>
+            <strong>$349</strong>
+            <small>con utilidad estimada</small>
+          </div>
+          <div class="mini-grid">
+            <div class="mini-card"><span>Comisiones</span><strong>12%</strong></div>
+            <div class="mini-card"><span>Utilidad</span><strong>$82</strong></div>
+            <div class="mini-card"><span>Margen</span><strong>24%</strong></div>
+            <div class="mini-card"><span>Estado</span><strong>Viable</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section problem-section">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Problema común</p>
+          <h2>Vender mucho no siempre significa ganar dinero.</h2>
+        </div>
+        <div class="text-block">
+          <p>
+            Muchos vendedores calculan su precio sumando una ganancia al costo, pero olvidan
+            comisiones, envío, empaque, descuentos, impuestos y gastos pequeños que reducen la utilidad.
+          </p>
+          <p>
+            VentaClara MX te ayuda a revisar tus números antes de publicar o cotizar un producto.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section calculator-section" id="calculadora">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Herramienta gratuita</p>
+          <h2>Calculadora de Precio Real de Venta</h2>
+          <p>
+            Llena los campos básicos. Puedes dejar en cero lo que no aplique a tu venta.
+          </p>
+        </div>
+
+        <div class="calculator-layout">
+          <form class="calculator-card" id="price-form">
+            <div class="form-section">
+              <h3>1. Costos del producto</h3>
+              <div class="input-grid">
+                <label>
+                  <span>Costo del producto</span>
+                  <input type="number" min="0" step="0.01" id="cost" value="150" />
+                </label>
+                <label>
+                  <span>Empaque</span>
+                  <input type="number" min="0" step="0.01" id="packaging" value="10" />
+                </label>
+                <label>
+                  <span>Envío que absorbes</span>
+                  <input type="number" min="0" step="0.01" id="shipping" value="0" />
+                </label>
+                <label>
+                  <span>Otros gastos</span>
+                  <input type="number" min="0" step="0.01" id="otherCosts" value="0" />
+                </label>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>2. Ganancia, comisiones e IVA</h3>
+              <div class="input-grid">
+                <label>
+                  <span>Ganancia deseada sobre costo (%)</span>
+                  <input type="number" min="0" step="0.01" id="profitPercent" value="40" />
+                </label>
+                <label>
+                  <span>Comisión plataforma (%)</span>
+                  <input type="number" min="0" max="90" step="0.01" id="platformFee" value="12" />
+                </label>
+                <label>
+                  <span>Comisión de pago (%)</span>
+                  <input type="number" min="0" max="90" step="0.01" id="paymentFee" value="3.5" />
+                </label>
+                <label>
+                  <span>Comisión fija de pago</span>
+                  <input type="number" min="0" step="0.01" id="fixedFee" value="0" />
+                </label>
+                <label>
+                  <span>Descuento/promoción (%)</span>
+                  <input type="number" min="0" max="90" step="0.01" id="discount" value="0" />
+                </label>
+                <label>
+                  <span>IVA a sumar al precio (%)</span>
+                  <input type="number" min="0" max="30" step="0.01" id="vat" value="16" />
+                </label>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>3. Revisión opcional</h3>
+              <div class="input-grid">
+                <label>
+                  <span>Precio al que pensabas vender</span>
+                  <input type="number" min="0" step="0.01" id="currentPrice" placeholder="Opcional" />
+                </label>
+                <label>
+                  <span>Redondear precio sugerido</span>
+                  <select id="rounding">
+                    <option value="1">Sin redondeo</option>
+                    <option value="5" selected>A múltiplos de $5</option>
+                    <option value="10">A múltiplos de $10</option>
+                    <option value="50">A múltiplos de $50</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" id="calculate-btn">Calcular precio</button>
+              <button type="reset" class="btn btn-light" id="reset-btn">Limpiar</button>
+            </div>
+          </form>
+
+          <aside class="results-card" aria-live="polite">
+            <div class="result-status" id="result-status">Listo para calcular</div>
+            <div class="main-result">
+              <span>Precio sugerido final</span>
+              <strong id="final-price">$0.00</strong>
+              <small>Precio aproximado con IVA incluido si lo capturaste.</small>
+            </div>
+
+            <div class="result-grid">
+              <div class="result-item">
+                <span>Precio antes de IVA</span>
+                <strong id="price-before-vat">$0.00</strong>
+              </div>
+              <div class="result-item">
+                <span>Costo total</span>
+                <strong id="total-cost">$0.00</strong>
+              </div>
+              <div class="result-item">
+                <span>Utilidad estimada</span>
+                <strong id="estimated-profit">$0.00</strong>
+              </div>
+              <div class="result-item">
+                <span>Margen real</span>
+                <strong id="real-margin">0%</strong>
+              </div>
+              <div class="result-item">
+                <span>Comisiones estimadas</span>
+                <strong id="fees-total">$0.00</strong>
+              </div>
+              <div class="result-item">
+                <span>Precio mínimo equilibrio</span>
+                <strong id="break-even">$0.00</strong>
+              </div>
+            </div>
+
+            <div class="scenario-box" id="current-scenario" hidden>
+              <h3>Revisión del precio actual</h3>
+              <p id="current-scenario-text"></p>
+            </div>
+
+            <div class="notice">
+              <strong>Nota:</strong> esta calculadora es una guía práctica. Los impuestos, comisiones y reglas pueden variar según plataforma, régimen fiscal y tipo de producto.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="section-heading narrow">
+          <p class="eyebrow">Cómo funciona</p>
+          <h2>Un cálculo simple para tomar mejores decisiones.</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <span>01</span>
+            <h3>Captura tus costos</h3>
+            <p>Incluye producto, envío, empaque y gastos extra que normalmente se olvidan.</p>
+          </article>
+          <article class="step-card">
+            <span>02</span>
+            <h3>Agrega comisiones</h3>
+            <p>Suma comisiones de marketplace, cobro, descuento o promoción.</p>
+          </article>
+          <article class="step-card">
+            <span>03</span>
+            <h3>Revisa tu utilidad</h3>
+            <p>Obtén precio sugerido, utilidad estimada, margen real y punto de equilibrio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section product-section" id="plantilla">
+      <div class="container">
+        <div class="section-heading narrow">
+          <p class="eyebrow">Plantillas para vender mejor</p>
+          <h2>Descarga la plantilla gratis o usa el pack avanzado.</h2>
+          <p>Primero prueba la versión básica. Si vendes seguido, el pack avanzado te ayuda a controlar productos, ventas, gastos y utilidad.</p>
+        </div>
+
+        <div class="product-options-grid">
+          <article class="product-card option-card">
+            <div>
+              <p class="eyebrow">Gratis</p>
+              <h3>Plantilla básica de cálculo de precios</h3>
+              <p>Ideal para probar el método y calcular precios de forma rápida.</p>
+              <ul class="check-list">
+                <li>Calculadora básica de precio.</li>
+                <li>Campos para costo, comisión, envío y utilidad.</li>
+                <li>Formato editable en Excel.</li>
+              </ul>
+            </div>
+            <div class="product-price-box">
+              <span>Descarga directa</span>
+              <strong>$0 MXN</strong>
+              <p>No requiere registro en esta versión inicial.</p>
+              <a class="btn btn-secondary" href="descargas/VentaClaraMX_Plantilla_Basica_Gratis.xlsx" download>Descargar plantilla gratis</a>
+            </div>
+          </article>
+
+          <article class="product-card option-card featured-option" id="pack-avanzado">
+            <div>
+              <p class="eyebrow">Producto de lanzamiento</p>
+              <h3>Pack VentaClara para Vendedores</h3>
+              <p>Versión avanzada para controlar precios, productos, ventas, gastos y utilidad mensual.</p>
+              <ul class="check-list">
+                <li>Calculadora de precios por producto.</li>
+                <li>Control de ventas y gastos.</li>
+                <li>Dashboard básico de utilidad.</li>
+                <li>Escenarios con descuento, envío y comisión.</li>
+              </ul>
+            </div>
+            <div class="product-price-box">
+              <span>Precio de lanzamiento</span>
+              <strong>$99 MXN</strong>
+              <p>Reemplaza este enlace por el link de Gumroad o Ko-fi cuando quede creado.</p>
+              <a class="btn btn-primary" href="#configurar-venta" aria-label="Producto pendiente de configuración">Comprar pack avanzado</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="configurar-venta">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Lanzamiento inicial</p>
+          <h2>Venta y entrega listas para conectar.</h2>
+        </div>
+        <div class="text-block">
+          <p>La web ya está lista para publicar. Para vender el pack avanzado, solo falta crear el producto en una plataforma de cobro y pegar el enlace en el botón de compra.</p>
+          <p>Mientras se valida la oferta, el producto de pago no debe subirse al sitio público ni al repositorio.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="preguntas">
+      <div class="container">
+        <div class="section-heading narrow">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2>Antes de usar la calculadora</h2>
+        </div>
+        <div class="faq-grid">
+          <details>
+            <summary>¿La calculadora garantiza mi utilidad?</summary>
+            <p>No. Es una herramienta de estimación. Tu utilidad real puede variar por comisiones, impuestos, devoluciones, descuentos y gastos no considerados.</p>
+          </details>
+          <details>
+            <summary>¿Sirve para Mercado Libre, Facebook o WhatsApp?</summary>
+            <p>Sí. Puedes adaptar los campos según dónde vendas. Si no tienes una comisión, déjala en cero.</p>
+          </details>
+          <details>
+            <summary>¿Por qué separa precio antes de IVA y precio final?</summary>
+            <p>Para que puedas ver el cálculo base y el precio que podrías mostrar al cliente si necesitas sumar IVA.</p>
+          </details>
+          <details>
+            <summary>¿La marca pertenece a una persona?</summary>
+            <p>No. VentaClara MX se presenta como una marca independiente de herramientas digitales.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/img/logo_ventaclara_mx.svg" alt="VentaClara MX" class="footer-logo" />
+        <p>Herramientas simples para vender con números claros.</p>
+      </div>
+      <div>
+        <strong>VentaClara MX</strong>
+        <a href="#calculadora">Calculadora</a>
+        <a href="#plantilla">Plantilla avanzada</a>
+        <a href="#preguntas">Preguntas</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/calculadora.js" defer></script>
+</body>
+</html>
